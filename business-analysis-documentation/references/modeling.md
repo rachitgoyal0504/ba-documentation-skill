@@ -22,3 +22,8 @@ If swimlanes are required use subgraphs per actor or a lane table; do not call a
 
 ## NFR discovery
 Consider performance, availability, security, privacy, accessibility, audit, retention, localization, scalability, recovery and support. Include only applicable confirmed targets; ask for missing measurable thresholds. Do not infer legal compliance from domain alone.
+## Modeling output contracts
+AS-IS: evidence-backed actor, system, step, data, handoff, bottleneck and decision. TO-BE: same structure plus changed capability and expected outcome. Use distinct diagrams; validate all branches terminate or loop intentionally.
+Swimlane: one lane per actual actor; handoffs explicit; keep system responsibility separate. For BPMN requested without validated BPMN tooling label Mermaid as conceptual, not compliant BPMN.
+DFD: context diagram (external actors, system boundary, named input/output flows); level 1 processes, stores and data flows. Balance external flows and avoid inventing stores; no control flow labels in data-flow diagram.
+User journey: persona, stage, goal, touchpoint, evidenced pain, opportunity (proposed).

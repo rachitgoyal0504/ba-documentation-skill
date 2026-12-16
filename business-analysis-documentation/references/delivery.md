@@ -14,3 +14,9 @@ Test ID | Requirement IDs | Module | Scenario | Priority | Preconditions | Test 
 
 ## Prioritization
 Use existing priority definitions; otherwise propose Must/Should/Could/Won't and keep inferred ratings marked proposed. Never silently convert recommendations into signed-off scope.
+## Agile delivery and validation
+- INVEST: independent enough to plan, negotiable, valuable, estimable by team, appropriately small, testable. Identify which criterion fails; split by user outcome, not arbitrary technical layers.
+- Epic -> feature -> story -> acceptance criterion. Backlog rows include ID, parent, actor, source, outcome, priority/status, dependency and estimate blank. Use the supplied Jira/Azure DevOps fields; CSV is import-ready only after mapping target project fields and escaping delimiters/formula-like inputs. Never write to an external backlog without permission.
+- Definition of Ready: goal, source, constraints, criteria and unresolved blockers known. Definition of Done: team-agreed criteria, test, review and documentation; do not mark complete without evidence.
+- Release plan: phases, objectives, feature IDs, dependencies, release criteria, unresolved decisions; dates and capacity TBD. MVP is a proposed smallest coherent journey, not agreed scope; compare exclusions. MoSCoW if requested; WSJF needs approved relative cost-of-delay components and job size, otherwise leave blank.
+- Test scenarios describe intent and requirement IDs; cases include distinct test data, preconditions, steps, observable expected outcomes. Test boundaries and exceptions only for backed rules. Trace test execution separately from coverage.

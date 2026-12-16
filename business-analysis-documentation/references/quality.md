@@ -9,3 +9,5 @@ Before returning a deliverable check:
 - Presentation: requested template and level of detail followed; tables readable; placeholders intentional; no confidential data in public examples.
 
 For document review, return Issue ID | Severity | Exact section/module | Finding | Evidence | Suggested correction | Impact. Severity: Critical (blocks safe delivery/sign-off), High (material scope or behavior ambiguity), Medium (quality/coverage gap), Low (editorial). Treat severity as assessment, not client approval.
+## Additional gates
+Verify approved vs sourced statuses, provenance and version lineage, data minimization, domain guidance marked as discovery, solution-neutral wording, impact of edits on dependent IDs and documented test coverage gaps. For deliberate exclusions no coverage penalty. For a targeted document review identify exact section/module, evidence and proposed replacement; if no section locator is available say so. Use the [review rubric](review.md) only when scoring is requested.
