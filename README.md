@@ -40,8 +40,8 @@ Version 1.0.0 is published. Package structure checked locally; behavioral testin
 ## Download statistics
 The release-download badge counts downloads of published release assets, not repository clones, individual users, or Claude installations. Badge values are cached and may take time to refresh.
 
-## Contributing
-Open an issue or pull request with a synthetic reproduction, expected behavior and proposed improvement. Do not include confidential client artifacts or personal data.
+## Access to future versions and contributing
+The official v1.0.0 release remains publicly available under its original MIT license. Future development and testing are managed privately by Rachit Goyal. To request access to an upcoming version or propose an improvement, contact the maintainer through GitHub or open an issue with a synthetic reproduction and expected behavior. Access to future versions is individually approved; only the maintainer publishes official versions. Do not include confidential client artifacts or personal data.
 
 ## License
 [MIT License](LICENSE). Independent community project; not affiliated with Anthropic.
